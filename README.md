@@ -110,3 +110,4 @@ This tool is for defensive purposes only. Use it on machines you own or are auth
 本工具仅用于安全防护目的，请在自己拥有或有权维护的设备上使用。
 
 欢迎大家交流
+发现了新的病毒路径
