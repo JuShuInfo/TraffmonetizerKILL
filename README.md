@@ -2,6 +2,8 @@
 
 [English](#english) | [中文](#中文)
 
+**Latest release / 最新下载: [TraffKiller v0.1.0](https://github.com/JuShuInfo/TraffmonetizerKILL/releases/tag/v0.1.0)**
+
 ---
 
 <a name="english"></a>
@@ -106,3 +108,5 @@ build.bat
 
 This tool is for defensive purposes only. Use it on machines you own or are authorized to service.
 本工具仅用于安全防护目的，请在自己拥有或有权维护的设备上使用。
+
+欢迎大家交流
