@@ -1,0 +1,32 @@
+#include <windows.h>
+#include "version.h"
+
+1 VERSIONINFO
+FILEVERSION     TK_VERSION_MAJOR,TK_VERSION_MINOR,TK_VERSION_PATCH,0
+PRODUCTVERSION  TK_VERSION_MAJOR,TK_VERSION_MINOR,TK_VERSION_PATCH,0
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName",      "TraffKiller Project"
+            VALUE "FileDescription",  "Traffmonetizer 专杀清理工具"
+            VALUE "FileVersion",      TK_VERSION_STR
+            VALUE "InternalName",     "TraffKiller"
+            VALUE "OriginalFilename", "TraffKiller_x64.exe"
+            VALUE "ProductName",      "TraffKiller"
+            VALUE "ProductVersion",   TK_VERSION_STR " (rules " TK_RULES_VERSION ")"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
+
+1 RT_MANIFEST "app.manifest"

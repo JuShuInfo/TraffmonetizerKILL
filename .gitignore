@@ -1,0 +1,14 @@
+# 恶意软件样本与分析产物 —— 禁止上传（GitHub 政策禁止托管恶意软件）
+NetworkHelper.exe
+nh_strings.txt
+_analysis/
+repocket/
+
+# 审计输出（含本机信息）
+TM_Audit2_*/
+TraffMonetizer_Audit/
+
+# 编译产物与日志
+TraffKiller/build/
+TraffKiller/build_log.txt
+TraffKiller/*_out.txt
