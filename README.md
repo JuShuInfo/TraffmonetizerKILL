@@ -110,4 +110,7 @@ This tool is for defensive purposes only. Use it on machines you own or are auth
 本工具仅用于安全防护目的，请在自己拥有或有权维护的设备上使用。
 
 欢迎大家交流
+
 发现了新的病毒路径
+
+2026.12.30发现这个恶意程序的变种非常多，又发现了很多随机的选项，稍后会整理到特征库
